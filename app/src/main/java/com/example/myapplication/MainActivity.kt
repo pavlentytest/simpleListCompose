@@ -131,7 +131,7 @@ fun ShowText(modifier: Modifier = Modifier) {
         Text(
             modifier = Modifier.padding(top = dimensionResource(R.dimen.first1)),
             text = counter.toString(),
-            fontSize = 100.sp,
+            fontSize = 10.sp,
             color = colorResource(R.color.purple_200)
         )
         Button(onClick = { counter++ }) {
